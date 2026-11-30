@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30T18:20:46Z",
+  "generatedAt": "2026-11-30T18:25:46Z",
   "symbol": "MSFT",
   "name": "Microsoft Corp.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 490.935,
+  "price": 490.8,
   "previousClose": 495.98,
-  "change": -5.045,
-  "changePercent": -1.0172,
+  "change": -5.18,
+  "changePercent": -1.0444,
   "currency": "USD",
-  "asOf": "2026-11-30T18:20:00Z",
+  "asOf": "2026-11-30T18:25:00Z",
   "error": null
 }
