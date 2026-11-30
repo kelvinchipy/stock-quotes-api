@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30T13:40:31Z",
+  "generatedAt": "2026-11-30T13:45:31Z",
   "symbol": "WEGE3",
   "name": "WEG ON",
   "market": "B3",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 50.44,
+  "price": 50.32,
   "previousClose": 50.33,
-  "change": 0.11,
-  "changePercent": 0.2186,
+  "change": -0.01,
+  "changePercent": -0.0199,
   "currency": "BRL",
-  "asOf": "2026-11-30T13:25:00Z",
+  "asOf": "2026-11-30T13:30:00Z",
   "error": null
 }
