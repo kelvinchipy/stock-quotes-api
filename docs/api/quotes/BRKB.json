@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T20:50:49Z",
+  "generatedAt": "2026-12-01T20:55:40Z",
   "symbol": "BRKB",
   "name": "Berkshire Hathaway Cl. B",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 575.21,
+  "price": 574.865,
   "previousClose": 574.8,
-  "change": 0.41,
-  "changePercent": 0.0713,
+  "change": 0.065,
+  "changePercent": 0.0113,
   "currency": "USD",
-  "asOf": "2026-12-01T20:50:00Z",
+  "asOf": "2026-12-01T20:55:00Z",
   "error": null
 }
