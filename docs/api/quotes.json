@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:31:01Z",
+  "generatedAt": "2026-12-02T09:35:49Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -257,9 +257,9 @@
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
       "price": 1552.02,
-      "previousClose": 1545.0,
-      "change": 7.02,
-      "changePercent": 0.4544,
+      "previousClose": 1537.48,
+      "change": 14.54,
+      "changePercent": 0.9457,
       "currency": "USD",
       "asOf": "2026-12-01T20:55:00Z",
       "error": null
@@ -399,12 +399,12 @@
       "name": "Dólar americano / Real (câmbio)",
       "market": "Câmbio",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 5.5911,
+      "price": 5.5895,
       "previousClose": 5.5888,
-      "change": 0.0023,
-      "changePercent": 0.0412,
+      "change": 0.0007,
+      "changePercent": 0.0125,
       "currency": "BRL",
-      "asOf": "2026-12-02T09:30:00Z",
+      "asOf": "2026-12-02T09:35:00Z",
       "error": null
     },
     {
