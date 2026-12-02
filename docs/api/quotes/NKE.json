@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T19:05:37Z",
+  "generatedAt": "2026-12-02T19:10:40Z",
   "symbol": "NKE",
   "name": "Nike Inc.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 35.49,
+  "price": 35.4702,
   "previousClose": 35.386,
-  "change": 0.104,
-  "changePercent": 0.2939,
+  "change": 0.0842,
+  "changePercent": 0.2379,
   "currency": "USD",
-  "asOf": "2026-12-02T19:05:00Z",
+  "asOf": "2026-12-02T19:10:00Z",
   "error": null
 }
