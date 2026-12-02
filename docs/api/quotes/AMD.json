@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T14:25:45Z",
+  "generatedAt": "2026-12-02T14:30:53Z",
   "symbol": "AMD",
   "name": "Advanced Micro Devices Inc.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 463.79,
-  "previousClose": 459.562,
-  "change": 4.228,
-  "changePercent": 0.92,
+  "price": 456.0,
+  "previousClose": 455.99,
+  "change": 0.01,
+  "changePercent": 0.0022,
   "currency": "USD",
-  "asOf": "2026-12-01T20:55:00Z",
+  "asOf": "2026-12-02T14:30:00Z",
   "error": null
 }
