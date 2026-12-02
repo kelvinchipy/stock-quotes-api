@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:10:47Z",
+  "generatedAt": "2026-12-02T13:15:54Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -100,12 +100,12 @@
       "name": "Patria Crédito Imobiliário FII (ex-CVBI11)",
       "market": "FII",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 68.77,
-      "previousClose": 70.61,
-      "change": -1.84,
-      "changePercent": -2.6059,
+      "price": 68.69,
+      "previousClose": 68.77,
+      "change": -0.08,
+      "changePercent": -0.1163,
       "currency": "BRL",
-      "asOf": "2026-12-01T19:55:00Z",
+      "asOf": "2026-12-02T13:00:00Z",
       "error": null
     },
     {
@@ -399,12 +399,12 @@
       "name": "Dólar americano / Real (câmbio)",
       "market": "Câmbio",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 5.5901,
+      "price": 5.591,
       "previousClose": 5.5888,
-      "change": 0.0013,
-      "changePercent": 0.0233,
+      "change": 0.0022,
+      "changePercent": 0.0394,
       "currency": "BRL",
-      "asOf": "2026-12-02T13:10:00Z",
+      "asOf": "2026-12-02T13:15:00Z",
       "error": null
     },
     {
