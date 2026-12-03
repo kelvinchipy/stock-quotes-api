@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T13:15:32Z",
+  "generatedAt": "2026-12-03T13:20:34Z",
   "symbol": "BBDC3",
   "name": "Bradesco ON",
   "market": "B3",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 13.72,
-  "previousClose": 14.11,
-  "change": -0.39,
-  "changePercent": -2.764,
+  "price": 13.6,
+  "previousClose": 13.72,
+  "change": -0.12,
+  "changePercent": -0.8746,
   "currency": "BRL",
-  "asOf": "2026-12-02T19:55:00Z",
+  "asOf": "2026-12-03T13:05:00Z",
   "error": null
 }
