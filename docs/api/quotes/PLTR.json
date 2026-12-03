@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T14:31:03Z",
+  "generatedAt": "2026-12-03T14:35:43Z",
   "symbol": "PLTR",
   "name": "Palantir Technologies Inc.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 182.61,
+  "price": 181.965,
   "previousClose": 181.54,
-  "change": 1.07,
-  "changePercent": 0.5894,
+  "change": 0.425,
+  "changePercent": 0.2341,
   "currency": "USD",
-  "asOf": "2026-12-03T14:30:00Z",
+  "asOf": "2026-12-03T14:35:00Z",
   "error": null
 }
