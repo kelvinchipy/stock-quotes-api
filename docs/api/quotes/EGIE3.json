@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T17:20:31Z",
+  "generatedAt": "2026-12-04T17:25:29Z",
   "symbol": "EGIE3",
   "name": "Engie Brasil Energia ON",
   "market": "B3",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 26.12,
+  "price": 26.1,
   "previousClose": 26.01,
-  "change": 0.11,
-  "changePercent": 0.4229,
+  "change": 0.09,
+  "changePercent": 0.346,
   "currency": "BRL",
-  "asOf": "2026-12-04T17:05:00Z",
+  "asOf": "2026-12-04T17:10:00Z",
   "error": null
 }
