@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T13:15:31Z",
+  "generatedAt": "2026-12-04T13:20:32Z",
   "symbol": "VBBR3",
   "name": "Vibra Energia ON",
   "market": "B3",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 31.49,
-  "previousClose": 32.44,
-  "change": -0.95,
-  "changePercent": -2.9285,
+  "price": 31.45,
+  "previousClose": 31.49,
+  "change": -0.04,
+  "changePercent": -0.127,
   "currency": "BRL",
-  "asOf": "2026-12-03T19:55:00Z",
+  "asOf": "2026-12-04T13:05:00Z",
   "error": null
 }
