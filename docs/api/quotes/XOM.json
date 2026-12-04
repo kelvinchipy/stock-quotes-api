@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T14:30:52Z",
+  "generatedAt": "2026-12-04T14:35:39Z",
   "symbol": "XOM",
   "name": "Exxon Mobil Corp.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 162.08,
+  "price": 161.315,
   "previousClose": 161.187,
-  "change": 0.893,
-  "changePercent": 0.554,
+  "change": 0.128,
+  "changePercent": 0.0794,
   "currency": "USD",
-  "asOf": "2026-12-04T14:30:00Z",
+  "asOf": "2026-12-04T14:35:00Z",
   "error": null
 }
