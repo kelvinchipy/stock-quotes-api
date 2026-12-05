@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:45:51Z",
+  "generatedAt": "2026-12-05T08:50:46Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -503,10 +503,10 @@
       "name": "Oracle Corp.",
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 97.47,
+      "price": 97.46,
       "previousClose": 107.9785,
-      "change": -10.5085,
-      "changePercent": -9.732,
+      "change": -10.5185,
+      "changePercent": -9.7413,
       "currency": "USD",
       "asOf": "2026-12-04T20:55:00Z",
       "error": null
