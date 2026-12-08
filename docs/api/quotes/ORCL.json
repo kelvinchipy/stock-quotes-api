@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T17:20:46Z",
+  "generatedAt": "2026-12-08T17:25:48Z",
   "symbol": "ORCL",
   "name": "Oracle Corp.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 94.5977,
-  "previousClose": 94.4899,
-  "change": 0.1078,
-  "changePercent": 0.1141,
+  "price": 94.65,
+  "previousClose": 94.48,
+  "change": 0.17,
+  "changePercent": 0.1799,
   "currency": "USD",
-  "asOf": "2026-12-08T17:20:00Z",
+  "asOf": "2026-12-08T17:25:00Z",
   "error": null
 }
