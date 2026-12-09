@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:15:52Z",
+  "generatedAt": "2026-12-09T21:20:54Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -347,10 +347,10 @@
       "name": "Exxon Mobil Corp.",
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 163.29,
+      "price": 163.31,
       "previousClose": 162.74,
-      "change": 0.55,
-      "changePercent": 0.338,
+      "change": 0.57,
+      "changePercent": 0.3503,
       "currency": "USD",
       "asOf": "2026-12-09T20:55:00Z",
       "error": null
@@ -399,12 +399,12 @@
       "name": "Dólar americano / Real (câmbio)",
       "market": "Câmbio",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 5.6783,
+      "price": 5.6771,
       "previousClose": 5.7107,
-      "change": -0.0324,
-      "changePercent": -0.5674,
+      "change": -0.0336,
+      "changePercent": -0.5884,
       "currency": "BRL",
-      "asOf": "2026-12-09T21:15:00Z",
+      "asOf": "2026-12-09T21:20:00Z",
       "error": null
     },
     {
