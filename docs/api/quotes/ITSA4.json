@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T17:10:31Z",
+  "generatedAt": "2026-12-09T17:15:31Z",
   "symbol": "ITSA4",
   "name": "Itaúsa PN",
   "market": "B3",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 13.0,
+  "price": 13.01,
   "previousClose": 12.91,
-  "change": 0.09,
-  "changePercent": 0.6971,
+  "change": 0.1,
+  "changePercent": 0.7746,
   "currency": "BRL",
-  "asOf": "2026-12-09T16:55:00Z",
+  "asOf": "2026-12-09T17:00:00Z",
   "error": null
 }
