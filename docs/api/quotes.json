@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:00:57Z",
+  "generatedAt": "2026-12-09T11:05:52Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -230,10 +230,10 @@
       "name": "Nebius Group N.V.",
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 92.53,
+      "price": 92.52,
       "previousClose": 91.7,
-      "change": 0.83,
-      "changePercent": 0.9051,
+      "change": 0.82,
+      "changePercent": 0.8942,
       "currency": "USD",
       "asOf": "2026-12-08T20:55:00Z",
       "error": null
@@ -387,9 +387,9 @@
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
       "price": 1134.5,
-      "previousClose": 1137.0,
-      "change": -2.5,
-      "changePercent": -0.2199,
+      "previousClose": 1136.5,
+      "change": -2.0,
+      "changePercent": -0.176,
       "currency": "USD",
       "asOf": "2026-12-08T20:55:00Z",
       "error": null
