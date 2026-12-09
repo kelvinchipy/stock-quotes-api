@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:55:48Z",
+  "generatedAt": "2026-12-09T14:01:00Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -9,12 +9,12 @@
       "name": "Vale ON",
       "market": "B3",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 58.63,
+      "price": 58.64,
       "previousClose": 58.45,
-      "change": 0.18,
-      "changePercent": 0.308,
+      "change": 0.19,
+      "changePercent": 0.3251,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -22,12 +22,12 @@
       "name": "Itaúsa PN",
       "market": "B3",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 12.93,
+      "price": 12.91,
       "previousClose": 12.91,
-      "change": 0.02,
-      "changePercent": 0.1549,
+      "change": 0.0,
+      "changePercent": 0.0,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -35,12 +35,12 @@
       "name": "Engie Brasil Energia ON",
       "market": "B3",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 25.82,
+      "price": 25.78,
       "previousClose": 25.75,
-      "change": 0.07,
-      "changePercent": 0.2718,
+      "change": 0.03,
+      "changePercent": 0.1165,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -48,12 +48,12 @@
       "name": "IRB Brasil RE ON",
       "market": "B3",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 63.86,
+      "price": 63.76,
       "previousClose": 62.96,
-      "change": 0.9,
-      "changePercent": 1.4295,
+      "change": 0.8,
+      "changePercent": 1.2706,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -66,7 +66,7 @@
       "change": -0.21,
       "changePercent": -0.4263,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -74,12 +74,12 @@
       "name": "Grendene ON",
       "market": "B3",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 3.62,
+      "price": 3.6,
       "previousClose": 3.58,
-      "change": 0.04,
-      "changePercent": 1.1173,
+      "change": 0.02,
+      "changePercent": 0.5587,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:35:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -87,12 +87,12 @@
       "name": "Ultrapar Participações ON",
       "market": "B3",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 31.83,
+      "price": 31.82,
       "previousClose": 30.51,
-      "change": 1.32,
-      "changePercent": 4.3264,
+      "change": 1.31,
+      "changePercent": 4.2937,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -100,12 +100,12 @@
       "name": "Patria Crédito Imobiliário FII (ex-CVBI11)",
       "market": "FII",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 64.07,
+      "price": 64.03,
       "previousClose": 64.1,
-      "change": -0.03,
-      "changePercent": -0.0468,
+      "change": -0.07,
+      "changePercent": -0.1092,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -126,12 +126,12 @@
       "name": "Eneva ON",
       "market": "B3",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 27.65,
+      "price": 27.59,
       "previousClose": 27.3,
-      "change": 0.35,
-      "changePercent": 1.2821,
+      "change": 0.29,
+      "changePercent": 1.0623,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -144,7 +144,7 @@
       "change": 0.08,
       "changePercent": 0.7011,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -152,12 +152,12 @@
       "name": "iShares Ibovespa (ETF)",
       "market": "ETF",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 165.75,
+      "price": 165.58,
       "previousClose": 164.86,
-      "change": 0.89,
-      "changePercent": 0.5399,
+      "change": 0.72,
+      "changePercent": 0.4367,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -165,12 +165,12 @@
       "name": "Kinea Fundo de Fundos FII",
       "market": "FII",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 72.89,
+      "price": 72.86,
       "previousClose": 72.19,
-      "change": 0.7,
-      "changePercent": 0.9697,
+      "change": 0.67,
+      "changePercent": 0.9281,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:30:00Z",
+      "asOf": "2026-12-09T13:40:00Z",
       "error": null
     },
     {
@@ -178,12 +178,12 @@
       "name": "Bradesco ON",
       "market": "B3",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 12.84,
+      "price": 12.8,
       "previousClose": 12.87,
-      "change": -0.03,
-      "changePercent": -0.2331,
+      "change": -0.07,
+      "changePercent": -0.5439,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "change": 1.67,
       "changePercent": 5.31,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -204,12 +204,12 @@
       "name": "Magazine Luiza ON",
       "market": "B3",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 8.78,
+      "price": 8.81,
       "previousClose": 8.59,
-      "change": 0.19,
-      "changePercent": 2.2119,
+      "change": 0.22,
+      "changePercent": 2.5611,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -222,7 +222,7 @@
       "change": 0.0,
       "changePercent": 0.0,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:40:00Z",
+      "asOf": "2026-12-09T13:45:00Z",
       "error": null
     },
     {
@@ -399,12 +399,12 @@
       "name": "Dólar americano / Real (câmbio)",
       "market": "Câmbio",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 5.6939,
+      "price": 5.6899,
       "previousClose": 5.7107,
-      "change": -0.0168,
-      "changePercent": -0.2942,
+      "change": -0.0208,
+      "changePercent": -0.3642,
       "currency": "BRL",
-      "asOf": "2026-12-09T13:55:00Z",
+      "asOf": "2026-12-09T14:00:00Z",
       "error": null
     },
     {
