@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T17:35:30Z",
+  "generatedAt": "2026-12-10T17:40:32Z",
   "symbol": "PCIP11",
   "name": "Patria Crédito Imobiliário FII (ex-CVBI11)",
   "market": "FII",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 63.27,
+  "price": 63.25,
   "previousClose": 63.16,
-  "change": 0.11,
-  "changePercent": 0.1742,
+  "change": 0.09,
+  "changePercent": 0.1425,
   "currency": "BRL",
-  "asOf": "2026-12-10T17:20:00Z",
+  "asOf": "2026-12-10T17:25:00Z",
   "error": null
 }
