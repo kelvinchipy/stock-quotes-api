@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T15:15:49Z",
+  "generatedAt": "2026-12-10T15:20:42Z",
   "symbol": "JNJ",
   "name": "Johnson & Johnson",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 261.61,
+  "price": 262.345,
   "previousClose": 265.99,
-  "change": -4.38,
-  "changePercent": -1.6467,
+  "change": -3.645,
+  "changePercent": -1.3704,
   "currency": "USD",
-  "asOf": "2026-12-10T15:15:00Z",
+  "asOf": "2026-12-10T15:20:00Z",
   "error": null
 }
