@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:05:51Z",
+  "generatedAt": "2026-12-11T09:10:51Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -257,9 +257,9 @@
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
       "price": 1420.235,
-      "previousClose": 1468.0,
-      "change": -47.765,
-      "changePercent": -3.2537,
+      "previousClose": 1416.0,
+      "change": 4.235,
+      "changePercent": 0.2991,
       "currency": "USD",
       "asOf": "2026-12-10T20:55:00Z",
       "error": null
@@ -348,9 +348,9 @@
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
       "price": 161.01,
-      "previousClose": 163.25,
-      "change": -2.24,
-      "changePercent": -1.3721,
+      "previousClose": 161.1,
+      "change": -0.09,
+      "changePercent": -0.0559,
       "currency": "USD",
       "asOf": "2026-12-10T20:55:00Z",
       "error": null
