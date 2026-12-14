@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T15:15:44Z",
+  "generatedAt": "2026-12-14T15:20:40Z",
   "symbol": "NVDA",
   "name": "NVIDIA Corp.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 127.245,
+  "price": 128.05,
   "previousClose": 127.8945,
-  "change": -0.6495,
-  "changePercent": -0.5078,
+  "change": 0.1555,
+  "changePercent": 0.1216,
   "currency": "USD",
-  "asOf": "2026-12-14T15:15:00Z",
+  "asOf": "2026-12-14T15:20:00Z",
   "error": null
 }
