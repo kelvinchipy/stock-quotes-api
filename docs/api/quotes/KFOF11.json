@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T13:10:31Z",
+  "generatedAt": "2026-12-17T13:15:30Z",
   "symbol": "KFOF11",
   "name": "Kinea Fundo de Fundos FII",
   "market": "FII",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 71.7,
-  "previousClose": 71.75,
-  "change": -0.05,
-  "changePercent": -0.0697,
+  "price": 71.55,
+  "previousClose": 71.7,
+  "change": -0.15,
+  "changePercent": -0.2092,
   "currency": "BRL",
-  "asOf": "2026-12-16T19:55:00Z",
+  "asOf": "2026-12-17T13:00:00Z",
   "error": null
 }
