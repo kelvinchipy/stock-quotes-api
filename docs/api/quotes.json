@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:05:45Z",
+  "generatedAt": "2026-12-17T08:11:09Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -152,10 +152,10 @@
       "name": "iShares Ibovespa (ETF)",
       "market": "ETF",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 161.09,
+      "price": 161.1,
       "previousClose": 160.64,
-      "change": 0.45,
-      "changePercent": 0.2801,
+      "change": 0.46,
+      "changePercent": 0.2864,
       "currency": "BRL",
       "asOf": "2026-12-16T19:55:00Z",
       "error": null
@@ -399,12 +399,12 @@
       "name": "Dólar americano / Real (câmbio)",
       "market": "Câmbio",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 5.7576,
+      "price": 5.7567,
       "previousClose": 5.7623,
-      "change": -0.0047,
-      "changePercent": -0.0816,
+      "change": -0.0056,
+      "changePercent": -0.0972,
       "currency": "BRL",
-      "asOf": "2026-12-17T08:00:00Z",
+      "asOf": "2026-12-17T08:05:00Z",
       "error": null
     },
     {
