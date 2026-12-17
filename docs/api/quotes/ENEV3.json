@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T15:00:47Z",
+  "generatedAt": "2026-12-17T15:05:28Z",
   "symbol": "ENEV3",
   "name": "Eneva ON",
   "market": "B3",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 27.09,
+  "price": 27.19,
   "previousClose": 27.1,
-  "change": -0.01,
-  "changePercent": -0.0369,
+  "change": 0.09,
+  "changePercent": 0.3321,
   "currency": "BRL",
-  "asOf": "2026-12-17T14:45:00Z",
+  "asOf": "2026-12-17T14:50:00Z",
   "error": null
 }
