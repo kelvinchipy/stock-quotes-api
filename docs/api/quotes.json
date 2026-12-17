@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:15:54Z",
+  "generatedAt": "2026-12-17T08:20:44Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -152,10 +152,10 @@
       "name": "iShares Ibovespa (ETF)",
       "market": "ETF",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 161.09,
+      "price": 161.1,
       "previousClose": 160.64,
-      "change": 0.45,
-      "changePercent": 0.2801,
+      "change": 0.46,
+      "changePercent": 0.2864,
       "currency": "BRL",
       "asOf": "2026-12-16T19:55:00Z",
       "error": null
