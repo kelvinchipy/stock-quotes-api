@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T14:25:37Z",
+  "generatedAt": "2026-12-17T14:30:39Z",
   "symbol": "KO",
   "name": "The Coca-Cola Co.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 93.105,
-  "previousClose": 93.03,
-  "change": 0.075,
-  "changePercent": 0.0806,
+  "price": 92.1783,
+  "previousClose": 92.97,
+  "change": -0.7917,
+  "changePercent": -0.8516,
   "currency": "USD",
-  "asOf": "2026-12-16T20:55:00Z",
+  "asOf": "2026-12-17T14:30:00Z",
   "error": null
 }
