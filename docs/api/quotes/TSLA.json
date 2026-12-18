@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T18:40:43Z",
+  "generatedAt": "2026-12-18T18:45:46Z",
   "symbol": "TSLA",
   "name": "Tesla Inc.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 388.94,
+  "price": 388.58,
   "previousClose": 373.75,
-  "change": 15.19,
-  "changePercent": 4.0642,
+  "change": 14.83,
+  "changePercent": 3.9679,
   "currency": "USD",
-  "asOf": "2026-12-18T18:40:00Z",
+  "asOf": "2026-12-18T18:45:00Z",
   "error": null
 }
