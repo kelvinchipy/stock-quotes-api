@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:20:51Z",
+  "generatedAt": "2026-12-18T09:25:48Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -257,9 +257,9 @@
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
       "price": 1446.0,
-      "previousClose": 1435.4504,
-      "change": 10.5496,
-      "changePercent": 0.7349,
+      "previousClose": 1445.0483,
+      "change": 0.9517,
+      "changePercent": 0.0659,
       "currency": "USD",
       "asOf": "2026-12-17T20:55:00Z",
       "error": null
@@ -309,9 +309,9 @@
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
       "price": 92.81,
-      "previousClose": 92.97,
-      "change": -0.16,
-      "changePercent": -0.1721,
+      "previousClose": 93.45,
+      "change": -0.64,
+      "changePercent": -0.6849,
       "currency": "USD",
       "asOf": "2026-12-17T20:55:00Z",
       "error": null
@@ -387,9 +387,9 @@
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
       "price": 1093.145,
-      "previousClose": 1084.99,
-      "change": 8.155,
-      "changePercent": 0.7516,
+      "previousClose": 1092.0,
+      "change": 1.145,
+      "changePercent": 0.1049,
       "currency": "USD",
       "asOf": "2026-12-17T20:55:00Z",
       "error": null
@@ -404,7 +404,7 @@
       "change": 0.0028,
       "changePercent": 0.0494,
       "currency": "BRL",
-      "asOf": "2026-12-18T09:15:00Z",
+      "asOf": "2026-12-18T09:20:00Z",
       "error": null
     },
     {
@@ -426,9 +426,9 @@
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
       "price": 567.12,
-      "previousClose": 556.4,
-      "change": 10.72,
-      "changePercent": 1.9267,
+      "previousClose": 568.39,
+      "change": -1.27,
+      "changePercent": -0.2234,
       "currency": "USD",
       "asOf": "2026-12-17T20:55:00Z",
       "error": null
