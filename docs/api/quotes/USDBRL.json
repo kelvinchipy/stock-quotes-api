@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T15:50:49Z",
+  "generatedAt": "2026-12-21T15:55:49Z",
   "symbol": "USDBRL",
   "name": "Dólar americano / Real (câmbio)",
   "market": "Câmbio",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 5.6875,
+  "price": 5.678,
   "previousClose": 5.6522,
-  "change": 0.0353,
-  "changePercent": 0.6245,
+  "change": 0.0258,
+  "changePercent": 0.4565,
   "currency": "BRL",
   "asOf": "2026-12-21T15:50:00Z",
   "error": null
