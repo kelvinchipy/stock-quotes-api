@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:01:01Z",
+  "generatedAt": "2026-12-22T21:05:53Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -399,12 +399,12 @@
       "name": "Dólar americano / Real (câmbio)",
       "market": "Câmbio",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 5.6584,
+      "price": 5.6589,
       "previousClose": 5.6419,
-      "change": 0.0165,
-      "changePercent": 0.2925,
+      "change": 0.017,
+      "changePercent": 0.3013,
       "currency": "BRL",
-      "asOf": "2026-12-22T21:00:00Z",
+      "asOf": "2026-12-22T21:05:00Z",
       "error": null
     },
     {
@@ -425,10 +425,10 @@
       "name": "Berkshire Hathaway Cl. B",
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 584.135,
+      "price": 584.0,
       "previousClose": 578.3,
-      "change": 5.835,
-      "changePercent": 1.009,
+      "change": 5.7,
+      "changePercent": 0.9856,
       "currency": "USD",
       "asOf": "2026-12-22T20:55:00Z",
       "error": null
