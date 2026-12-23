@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T15:15:38Z",
+  "generatedAt": "2026-12-23T15:20:49Z",
   "symbol": "BLK",
   "name": "BlackRock Inc.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 1117.8901,
+  "price": 1116.63,
   "previousClose": 1118.57,
-  "change": -0.6799,
-  "changePercent": -0.0608,
+  "change": -1.94,
+  "changePercent": -0.1734,
   "currency": "USD",
-  "asOf": "2026-12-23T15:15:00Z",
+  "asOf": "2026-12-23T15:20:00Z",
   "error": null
 }
