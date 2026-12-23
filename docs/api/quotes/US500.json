@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T19:45:56Z",
+  "generatedAt": "2026-12-23T19:50:49Z",
   "symbol": "US500",
   "name": "S&P 500 (índice)",
   "market": "Índice",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 7359.1802,
+  "price": 7358.52,
   "previousClose": 7315.8799,
-  "change": 43.3003,
-  "changePercent": 0.5919,
+  "change": 42.6401,
+  "changePercent": 0.5828,
   "currency": "USD",
-  "asOf": "2026-12-23T19:45:00Z",
+  "asOf": "2026-12-23T19:50:00Z",
   "error": null
 }
