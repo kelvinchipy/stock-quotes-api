@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T15:05:34Z",
+  "generatedAt": "2026-12-23T15:10:40Z",
   "symbol": "BOVA11",
   "name": "iShares Ibovespa (ETF)",
   "market": "ETF",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 163.42,
+  "price": 163.1,
   "previousClose": 163.31,
-  "change": 0.11,
-  "changePercent": 0.0674,
+  "change": -0.21,
+  "changePercent": -0.1286,
   "currency": "BRL",
-  "asOf": "2026-12-23T14:50:00Z",
+  "asOf": "2026-12-23T14:55:00Z",
   "error": null
 }
