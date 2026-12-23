@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T13:15:35Z",
+  "generatedAt": "2026-12-23T13:20:31Z",
   "symbol": "IRBR3",
   "name": "IRB Brasil RE ON",
   "market": "B3",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 59.06,
-  "previousClose": 61.38,
-  "change": -2.32,
-  "changePercent": -3.7797,
+  "price": 59.05,
+  "previousClose": 59.06,
+  "change": -0.01,
+  "changePercent": -0.0169,
   "currency": "BRL",
-  "asOf": "2026-12-22T19:55:00Z",
+  "asOf": "2026-12-23T13:05:00Z",
   "error": null
 }
