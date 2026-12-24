@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T14:45:47Z",
+  "generatedAt": "2026-12-24T14:50:53Z",
   "symbol": "SKHY",
   "name": "SKHY (verificar ativo exato após 1ª execução)",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 126.6201,
+  "price": 126.99,
   "previousClose": 127.33,
-  "change": -0.7099,
-  "changePercent": -0.5575,
+  "change": -0.34,
+  "changePercent": -0.267,
   "currency": "USD",
-  "asOf": "2026-12-24T14:45:00Z",
+  "asOf": "2026-12-24T14:50:00Z",
   "error": null
 }
