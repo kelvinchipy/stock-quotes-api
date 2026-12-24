@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T16:31:02Z",
+  "generatedAt": "2026-12-24T16:35:38Z",
   "symbol": "GLD",
   "name": "SPDR Gold Shares (ETF)",
   "market": "ETF",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 332.97,
+  "price": 332.8101,
   "previousClose": 330.9313,
-  "change": 2.0387,
-  "changePercent": 0.616,
+  "change": 1.8788,
+  "changePercent": 0.5677,
   "currency": "USD",
-  "asOf": "2026-12-24T16:30:00Z",
+  "asOf": "2026-12-24T16:35:00Z",
   "error": null
 }
