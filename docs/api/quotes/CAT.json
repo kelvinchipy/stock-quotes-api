@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T19:55:51Z",
+  "generatedAt": "2026-12-28T20:01:05Z",
   "symbol": "CAT",
   "name": "Caterpillar Inc.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 586.64,
+  "price": 586.155,
   "previousClose": 587.681,
-  "change": -1.041,
-  "changePercent": -0.1771,
+  "change": -1.526,
+  "changePercent": -0.2597,
   "currency": "USD",
-  "asOf": "2026-12-28T19:55:00Z",
+  "asOf": "2026-12-28T20:00:00Z",
   "error": null
 }
