@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T19:00:38Z",
+  "generatedAt": "2026-12-28T19:05:29Z",
   "symbol": "VALE3",
   "name": "Vale ON",
   "market": "B3",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 55.01,
+  "price": 54.99,
   "previousClose": 54.94,
-  "change": 0.07,
-  "changePercent": 0.1274,
+  "change": 0.05,
+  "changePercent": 0.091,
   "currency": "BRL",
-  "asOf": "2026-12-28T18:45:00Z",
+  "asOf": "2026-12-28T18:50:00Z",
   "error": null
 }
