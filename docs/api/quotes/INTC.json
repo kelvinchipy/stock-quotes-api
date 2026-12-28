@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T15:30:54Z",
+  "generatedAt": "2026-12-28T15:35:40Z",
   "symbol": "INTC",
   "name": "Intel Corp.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 57.2,
+  "price": 57.005,
   "previousClose": 56.7395,
-  "change": 0.4605,
-  "changePercent": 0.8116,
+  "change": 0.2655,
+  "changePercent": 0.4679,
   "currency": "USD",
-  "asOf": "2026-12-28T15:30:00Z",
+  "asOf": "2026-12-28T15:35:00Z",
   "error": null
 }
