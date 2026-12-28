@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:05:54Z",
+  "generatedAt": "2026-12-28T09:10:53Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -491,9 +491,9 @@
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
       "price": 208.14,
-      "previousClose": 207.11,
-      "change": 1.03,
-      "changePercent": 0.4973,
+      "previousClose": 207.41,
+      "change": 0.73,
+      "changePercent": 0.352,
       "currency": "USD",
       "asOf": "2026-12-24T17:55:00Z",
       "error": null
