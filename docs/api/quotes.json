@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:11:46Z",
+  "generatedAt": "2026-12-29T01:15:54Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -400,9 +400,9 @@
       "market": "Câmbio",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
       "price": 5.672,
-      "previousClose": 5.6778,
-      "change": -0.0058,
-      "changePercent": -0.1022,
+      "previousClose": 5.672,
+      "change": 0.0,
+      "changePercent": 0.0,
       "currency": "BRL",
       "asOf": "2026-12-29T01:05:00Z",
       "error": null
