@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T19:40:42Z",
+  "generatedAt": "2026-12-31T19:45:42Z",
   "symbol": "MELI",
   "name": "MercadoLibre Inc.",
   "market": "US",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-  "price": 1466.0,
+  "price": 1465.955,
   "previousClose": 1462.0,
-  "change": 4.0,
-  "changePercent": 0.2736,
+  "change": 3.955,
+  "changePercent": 0.2705,
   "currency": "USD",
-  "asOf": "2026-12-31T19:40:00Z",
+  "asOf": "2026-12-31T19:45:00Z",
   "error": null
 }
