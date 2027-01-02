@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:15:57Z",
+  "generatedAt": "2027-01-02T03:20:56Z",
   "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
   "count": 39,
   "okCount": 38,
@@ -282,10 +282,10 @@
       "name": "NVIDIA Corp.",
       "market": "US",
       "source": "Yahoo Finance (atraso aproximado de 15 a 20 minutos)",
-      "price": 134.78,
+      "price": 134.84,
       "previousClose": 135.98,
-      "change": -1.2,
-      "changePercent": -0.8825,
+      "change": -1.14,
+      "changePercent": -0.8384,
       "currency": "USD",
       "asOf": "2026-12-31T20:55:00Z",
       "error": null
